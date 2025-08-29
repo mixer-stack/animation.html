@@ -1,0 +1,33 @@
+.text{
+    position: relative;
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 1;
+    top: 79px;
+    left: 220px;
+    z-index: 0
+}
+.door{
+    position: relative;
+    width: 260px;
+    height: 125px;
+    border: 3px solid #651142;
+    background-color: #872d62;
+}
+.box{
+    position: absolute;
+    width: 550px;
+    height: 160px;
+    background-color:#f5f5f5;
+    perspective: 1000px; 
+}
+#second{
+    position: relative;
+    rotate: 180deg;
+    top: -131px;
+    left: 265px;
+}
+.box:hover .door{
+    transition: all 2s ease-in-out;
+    transform: rotateY(65deg);
+}

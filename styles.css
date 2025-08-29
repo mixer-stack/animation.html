@@ -1,0 +1,46 @@
+.clock{
+    height: 200px;
+    width: 200px;
+    border: 2px solid #0e8586;
+    border-radius: 50%;
+    margin: 200px auto;
+    position: absolute;
+}
+.center{
+    height: 7px;
+    width: 7px;
+    border: 2px solid #0e8586;
+    background-color: #0e8586;
+    border-radius: 50%;
+    position: absolute;
+    top: 94px;
+    left: 94px;
+}
+.minute{
+    position: relative;
+    height: 65px;
+    width: 4px;
+    background-color: #0e8586;
+    animation: clockwise 10s linear infinite;
+    top: 35px;
+    left: 97px;
+}
+.second{
+    position: relative;
+    height: 80px;
+    width: 3px;
+    background-color: #0e8586;
+    animation: clockwise 5s linear infinite;
+    top: -46px;
+    left: 98px;
+}
+@keyframes clockwise {
+    from {
+        transform: rotate(0deg);
+        transform-origin: bottom center;
+    }
+    to {
+        transform: rotate(360deg);
+        transform-origin: bottom center;
+    }
+}
